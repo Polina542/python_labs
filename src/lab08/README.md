@@ -258,6 +258,7 @@ if __name__ == "__main__":
 ![alt text](../../images/lab08/image2.png)
 
 
+
 `students_input.json`
 ```
 [
@@ -294,6 +295,7 @@ if __name__ == "__main__":
 ]
 ```
 
+
 `students_output.json`
 ```
 [
@@ -329,6 +331,7 @@ if __name__ == "__main__":
   }
 ]
 ```
+
 
 `students_bad.json`
 ```
@@ -395,6 +398,7 @@ if __name__ == "__main__":
   }
 ]
 ```
+
 
 `students_bad_output.json`
 ```
