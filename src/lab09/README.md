@@ -1,6 +1,6 @@
 # ЛР9 — «База данных» на CSV: CRUD-функции над students.csv и CLI
 
-## 1. `group.py`
+## 1. group.py
 
 ```
 import csv
@@ -101,7 +101,7 @@ def update_student(path, fio, **fields):
     return False
 ```
 
-## 2. `cli_students.py`
+## 2. cli_students.py
 
 ```
 import argparse
@@ -223,13 +223,13 @@ if __name__ == "__main__":
     main()
 ```
 
-## `команды`
+## команды
 ![alt text](../../images/lab09/image1.png)
 
-## `обработка ошибок`
+## обработка ошибок
 ![alt text](../../images/lab09/image2.png)
 
-## `students.csv`
+## students.csv
 ```
 fio,birthdate,group,gpa
 Иванов Иван,2007-10-10,БИВТ-26-6-1,4.3
