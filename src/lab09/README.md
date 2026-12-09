@@ -71,8 +71,8 @@ def add_student(path, student):
 
 
 def find_students(path, substr):
-    needle = substr.lower()
-    return [r for r in load_students(path) if needle in r["fio"].lower()]
+    needle = substr.casefold()
+    return [r for r in load_students(path) if needle in r["fio"].casefold()]
 
 
 def remove_student(path, fio):
@@ -165,7 +165,7 @@ def cmd_update(db: str, fio: str, gpa: str | None, group: str | None,
     print("Запись обновлена")
 
 
-def main() -> None:
+def main():
     parser = argparse.ArgumentParser(
         description="CRUD-утилита для хранилища студентов")
     parser.add_argument("--db", default=DEFAULT_DB,

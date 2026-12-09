@@ -59,7 +59,7 @@ def cmd_update(db: str, fio: str, gpa: str | None, group: str | None,
     print("Запись обновлена")
 
 
-def main() -> None:
+def main():
     parser = argparse.ArgumentParser(
         description="CRUD-утилита для хранилища студентов")
     parser.add_argument("--db", default=DEFAULT_DB,

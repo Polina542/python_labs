@@ -66,8 +66,8 @@ def add_student(path, student):
 
 
 def find_students(path, substr):
-    needle = substr.lower()
-    return [r for r in load_students(path) if needle in r["fio"].lower()]
+    needle = substr.casefold()
+    return [r for r in load_students(path) if needle in r["fio"].casefold()]
 
 
 def remove_student(path, fio):
